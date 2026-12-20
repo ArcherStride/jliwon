@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# dsh bundle patch: inserts the tradingagents plugin into a profile's layer stack.
+- insert:
+    - id: tradingagents
+      name: 'dsh-tradingagents'
